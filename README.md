@@ -15,7 +15,7 @@ Our first step is to library the required packages:
 - We use [tidyterra](https://dieghernan.github.io/tidyterra) package to
   visualizing multicolar raster throught ggplot;
 
-- We use [terra](https://github.com/ipeaGIT/geobr) package to export our
+- We use [terra](https://rspatial.github.io/terra/) package to export our
   downloaded raster.
 
 # Packages
@@ -144,6 +144,7 @@ image |>
 ```
 
     ## |---------|---------|---------|---------|=========================================                                          
+
 
 
 
